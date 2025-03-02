@@ -16,7 +16,7 @@ class I18nManager {
      */
     async loadLanguage(lang) {
         try {
-            const response = await fetch(`i18n/${lang}.json`);
+            const response = await fetch(`assets/i18n/${lang}.json`);
             if (!response.ok) {
                 throw new Error(`Failed to load language file: ${lang}.json`);
             }
