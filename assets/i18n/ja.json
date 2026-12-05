@@ -1,9 +1,9 @@
 {
   "nav": {
     "gallery": "ギャラリー",
-    "programming": "プログラミング",
     "streaming": "配信活動",
-    "contact": "連絡先"
+    "contact": "連絡先",
+    "projects": "プロジェクト"
   },
   "main": {
     "title": "NewAITees",
@@ -67,5 +67,23 @@
   "language": {
     "ja": "日本語",
     "en": "English"
+  },
+  "projects": {
+    "title": "プロジェクト",
+    "description": "AIエージェント、クリエイティブツール、ゲームなど、公式ツールの延長線上にない独自の実装に力を入れています。",
+    "workflow_engine": "GitHub自体をメッセージキューにした、3エージェント構成の自律開発エンジン。Planner/Worker/Reviewerが協調してIssueからPRまでを自動で進める。",
+    "manzai_studio": "漫才の台本生成とLive2Dアバター、音声合成を組み合わせた創作エンターテインメント。",
+    "ghostkeeper": "ローカルLLMがゲームマスターを務めるクトゥルフ神話TRPGアプリ。",
+    "distribution_visualization": "3D物理演算を使って確率分布の振る舞いを可視化する、数学・教育テーマのプロジェクト。",
+    "game_terrarium": "複数のAIエージェントが自律的に生活する様子を眺める、放置観戦型のシミュレーションゲーム実験。",
+    "eventinbox": "未確認のイベントを画面に残し続けるデスクトップ通知アプリ。現在開発中でまだGitHub未公開。",
+    "in_progress_badge": "開発中",
+    "ci_badge": "CI稼働中"
+  },
+  "software": {
+    "title": "ソフトウェア",
+    "description": "実験プロジェクトだけでなく、実際に販売しているソフトウェアもあります。",
+    "endless_bgm_player": "Stable Audioを使って、PC上でBGMを無限に生成し続けるWindows向けデスクトップアプリ。作業用・配信用のループ音源が不要になります。",
+    "coming_soon": "販売準備中"
   }
 }
