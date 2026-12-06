@@ -82,7 +82,7 @@ File Structure Generated at: 2025-03-02 13:38:36.138677
 │   │   │       ├── 🖼️ 28-11166814-4-2.png
 │   │   │       └── 🖼️ 9-715231994-3-20.png
 │   │   ├── 📁 images/
-│   │   │   └── 🖼️ 247-958349849-0-12.png
+│   │   │   └── 🖼️ 247-958349849-0-12.jpg
 │   │   └── 📁 js/
 │   │       ├── 📄 gallery-data.json
 │   │       └── 🔧 home-gallery.js
@@ -201,7 +201,7 @@ File Structure Generated at: 2025-03-02 13:38:36.138677
 │   │   ├── 📄 en.json
 │   │   └── 📄 ja.json
 │   ├── 📁 images/
-│   │   └── 🖼️ 247-958349849-0-12.png
+│   │   └── 🖼️ 247-958349849-0-12.jpg
 │   └── 📁 js/
 │       ├── 📄 gallery-data.json
 │       ├── 🔧 gallery.js
