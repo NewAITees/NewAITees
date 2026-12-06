@@ -76,7 +76,7 @@ img {
 }
 
 .main-nav a:hover {
-    background-color: rgba(52, 152, 219, 0.1);
+    background-color: rgba(124, 92, 255, 0.15);
 }
 
 .language-switcher {
@@ -89,6 +89,7 @@ img {
     border: 1px solid var(--primary-color);
     border-radius: var(--border-radius);
     padding: var(--spacing-xs) var(--spacing-sm);
+    color: var(--dark-color);
     cursor: pointer;
     transition: all var(--transition-speed) ease;
 }
@@ -107,7 +108,7 @@ img {
     text-align: center;
     background-size: cover;
     background-position: center;
-    background-image: url('../images/247-958349849-0-12.png');
+    background-image: url('../images/247-958349849-0-12.jpg');
     position: relative;
 }
 
@@ -143,8 +144,8 @@ img {
 /* ギャラリープレビューセクション */
 .gallery-preview-section {
     padding: 60px 0;
-    background-color: #f9f9f9;
-    color: var(--dark-color); /* ダークモードでも文字が見えるように */
+    background-color: var(--surface-color);
+    color: var(--dark-color);
 }
 
 .section-title {
@@ -189,7 +190,7 @@ img {
 
 .home-gallery-item-info {
     padding: 10px;
-    background-color: rgba(255, 255, 255, 0.9);
+    background-color: rgba(11, 12, 16, 0.85);
     position: absolute;
     bottom: 0;
     left: 0;
@@ -211,7 +212,7 @@ img {
 .view-more-btn {
     display: inline-block;
     padding: 10px 25px;
-    background-color: #333;
+    background-image: var(--accent-gradient);
     color: white;
     text-decoration: none;
     border-radius: 4px;
@@ -219,7 +220,7 @@ img {
 }
 
 .view-more-btn:hover {
-    background-color: #555;
+    opacity: 0.85;
 }
 
 .gallery-modal {
@@ -271,8 +272,8 @@ img {
 
 /* 配信セクション（基本レイアウトのみ） */
 .streaming {
-    background-color: white;
-    color: var(--dark-color); /* 明示的に指定 */
+    background-color: var(--surface-color);
+    color: var(--dark-color);
 }
 
 .streaming h2 {
@@ -330,7 +331,7 @@ img {
 .github-issues {
     margin-top: 40px;
     padding-top: 30px;
-    border-top: 1px solid rgba(0,0,0,0.1);
+    border-top: 1px solid var(--border-color);
 }
 
 .github-button {
@@ -353,8 +354,8 @@ img {
 .issue-guidelines {
     margin-top: 20px;
     padding: 15px;
-    background-color: rgba(0,0,0,0.05);
-    border-radius: 4px;
+    background-color: var(--surface-color-alt);
+    border-radius: var(--border-radius-sm);
 }
 
 .issue-guidelines h4 {
@@ -383,15 +384,15 @@ img {
     align-items: center;
     gap: 8px;
     padding: 8px 15px;
-    background-color: #f5f5f5;
-    border-radius: 5px;
+    background-color: var(--surface-color-alt);
+    border-radius: var(--border-radius-sm);
     text-decoration: none;
-    color: #333;
+    color: var(--dark-color);
     transition: all 0.3s ease;
 }
 
 .sns-icon:hover {
-    background-color: #eaeaea;
+    background-color: var(--surface-color);
     transform: translateY(-2px);
 }
 
@@ -406,7 +407,7 @@ img {
 
 /* GitHubのアイコンカラー */
 .sns-icon[aria-label="GitHub"] i {
-    color: #333;
+    color: var(--dark-color);
 }
 
 /* Instagramのアイコンカラー */
@@ -416,14 +417,216 @@ img {
 
 /* フッター */
 #footer {
-    background-color: var(--dark-color);
-    color: var(--light-color);
+    background-color: #06070a;
+    color: var(--text-muted);
     padding: var(--spacing-lg) 0;
     text-align: center;
+    border-top: 1px solid var(--border-color);
 }
 
 .footer-container {
     padding: 0 var(--spacing-md);
+}
+
+/* プロジェクトセクション（Bentoグリッド） */
+.projects-section {
+    background-color: var(--bg-color);
+    padding: var(--spacing-xxl) 0;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+}
+
+.project-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-lg);
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    color: var(--dark-color);
+    overflow: hidden;
+    transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease, border-color var(--transition-speed) ease;
+}
+
+.project-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: var(--accent-gradient);
+    opacity: 0;
+    transition: opacity var(--transition-speed) ease;
+    z-index: 0;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--box-shadow-lift);
+    border-color: transparent;
+}
+
+.project-card:hover::before {
+    opacity: 0.12;
+}
+
+.project-card--featured {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.project-card--inprogress {
+    border-style: dashed;
+}
+
+.project-card-header {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-sm);
+}
+
+.project-card-title {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    margin: 0;
+}
+
+.project-card--featured .project-card-title {
+    font-size: var(--font-size-xl);
+}
+
+.project-card-badge {
+    font-family: var(--mono-font);
+    font-size: var(--font-size-xs);
+    padding: 2px 8px;
+    border-radius: 999px;
+    background-color: var(--surface-color-alt);
+    color: var(--secondary-color);
+    white-space: nowrap;
+}
+
+.project-card-badge--progress {
+    color: #ffb86b;
+}
+
+.project-card-desc {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    color: var(--text-muted);
+    font-size: var(--font-size-sm);
+    line-height: 1.7;
+    flex-grow: 1;
+}
+
+.project-card-tags {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-xs);
+}
+
+.project-card-tag {
+    font-size: var(--font-size-xs);
+    padding: 2px 10px;
+    border-radius: 999px;
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+}
+
+/* ソフトウェア紹介セクション */
+.software-section {
+    background-color: var(--surface-color);
+    padding: var(--spacing-xxl) 0;
+}
+
+.software-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--spacing-lg);
+    margin-top: var(--spacing-xl);
+    padding: var(--spacing-lg);
+    background-color: var(--surface-color-alt);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+}
+
+.software-card-title {
+    margin: 0 0 var(--spacing-xs);
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+}
+
+.software-card-desc {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: var(--font-size-sm);
+    line-height: 1.7;
+}
+
+.software-card-demo-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    margin-top: var(--spacing-sm);
+    color: var(--secondary-color);
+    font-size: var(--font-size-sm);
+    text-decoration: none;
+}
+
+.software-card-demo-link:hover {
+    text-decoration: underline;
+}
+
+.software-card-cta {
+    display: inline-block;
+    padding: 10px 22px;
+    border-radius: var(--border-radius-sm);
+    background-image: var(--accent-gradient);
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: opacity var(--transition-speed) ease;
+}
+
+.software-card-cta:hover {
+    opacity: 0.85;
+}
+
+.software-card-cta-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    align-items: stretch;
+}
+
+.software-card-cta--alt {
+    background-image: none;
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--dark-color);
+    text-align: center;
+}
+
+.software-card-cta--alt:hover {
+    opacity: 1;
+    border-color: var(--primary-color);
+}
+
+.software-card + .software-card {
+    margin-top: var(--spacing-md);
 }
 
 

@@ -1,9 +1,9 @@
 {
   "nav": {
     "gallery": "Gallery",
-    "programming": "Programming",
     "streaming": "Game Streaming",
-    "contact": "Contact"
+    "contact": "Contact",
+    "projects": "Projects"
   },
   "main": {
     "title": "NewAITees",
@@ -71,5 +71,26 @@
   "language": {
     "ja": "日本語",
     "en": "English"
+  },
+  "projects": {
+    "title": "Projects",
+    "description": "AI agents, creative tools, and games -- things that do not just sit on top of what official tools already do well.",
+    "workflow_engine": "A 3-agent autonomous development engine that uses GitHub itself as a message queue. Planner, Worker, and Reviewer cooperate to take issues to merged PRs.",
+    "manzai_studio": "Creative entertainment combining AI-generated comedy scripts, a Live2D avatar, and speech synthesis.",
+    "ghostkeeper": "A Call of Cthulhu TRPG app where a local LLM acts as the game master.",
+    "distribution_visualization": "Visualizes probability distributions using 3D physics simulation -- a math and education themed project.",
+    "game_terrarium": "An idle-watching simulation experiment where multiple AI agents live out their own lives.",
+    "eventinbox": "A desktop notification app that keeps unacknowledged events visible. Still in development and not yet public on GitHub.",
+    "in_progress_badge": "In progress",
+    "ci_badge": "CI running"
+  },
+  "software": {
+    "title": "Software",
+    "description": "Beyond experimental projects, I also sell real software.",
+    "endless_bgm_player": "A Windows desktop app that uses Stable Audio to generate endless background music locally -- no more looping tracks for work or streaming.",
+    "buy_on_booth": "Buy on BOOTH",
+    "buy_on_itch": "Buy on itch.io",
+    "watch_demo": "Watch demo video",
+    "game_assets": "Fantasy monster, background, and item token packs for TRPG and VTT use. Free sample packs are also available."
   }
 }
