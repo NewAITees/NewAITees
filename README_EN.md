@@ -1,6 +1,6 @@
 # NewAITees
 
-![Main Visual Image](./assets/images/247-958349849-0-12.png)
+![Main Visual Image](./assets/images/247-958349849-0-12.jpg)
 
 This is my personal project that brings together various activities including AI art, programming, and game streaming.  
 Feel free to browse through the art gallery, join me through streaming links, and enjoy however you like.
@@ -32,14 +32,25 @@ The gallery is currently available on GitHub Pages
 
 ---
 
-## Programming Activities
-I'm involved in programming activities mainly related to AITuber, generative AI, and Model Context Protocol (MCP).
+## Projects
+AI agents, creative tools, and games -- things that do not just sit on top of what official tools already do well.
 
-Examples
-- [TaskMateAI](https://github.com/NewAITees/TaskMateAI)
-    - AI task management tool: A web application that streamlines task management for AI agents
-- AItuber applications: AI response generation systems for Virtual YouTubers
-- Generative AI tools: Image generation assistant tools utilizing generative AI models like Stable Diffusion
+- [workflow-engine](https://github.com/NewAITees/workflow-engine) -- A 3-agent autonomous development engine that uses GitHub itself as a message queue
+- [ManzAI_Studio](https://github.com/NewAITees/ManzAI_Studio) -- Creative entertainment combining AI-generated comedy scripts, a Live2D avatar, and speech synthesis
+- [GhostKeeper](https://github.com/NewAITees/GhostKeeper) -- A Call of Cthulhu TRPG app where a local LLM acts as the game master
+- [distribution_visualization](https://github.com/NewAITees/distribution_visualization) -- Visualizes probability distributions using 3D physics simulation
+- [game_terrarium](https://github.com/NewAITees/game_terrarium) -- An idle-watching simulation experiment where multiple AI agents live out their own lives
+- EventInbox -- A desktop notification app that keeps unacknowledged events visible (in progress, not yet public on GitHub)
+
+See the portfolio site's [Projects section](https://newaitees.github.io/NewAITees/#projects) for more.
+
+## Software
+Beyond experimental projects, I also sell real software.
+
+- **Endless BGM Player** -- A Windows desktop app that uses Stable Audio to generate endless background music locally
+  [BOOTH](https://booth.pm/ja/items/9056776) / [itch.io](https://newaitees.itch.io)
+- **NewAITees — AI Game Assets** -- Fantasy monster/background/item token packs for TRPG and VTT use (free samples available)
+  [itch.io](https://newaitees.itch.io)
 
 ## Streaming Activities
 I'm currently streaming AITuber, generative AI, and AI Coding activities on Twitch.
@@ -53,6 +64,8 @@ If you follow my channel, I'll gift you one AI-generated image.
 
 - **Twitch**: [@JapaneseOtakuProgrammer](https://www.twitch.tv/japaneseotakuprogrammer)  
 - **Instagram**: [@NewAITees](https://www.instagram.com/new_ai_tees/)  
+- **BOOTH**: [New AI Tees](https://booth.pm/ja/items/9056776)  
+- **itch.io**: [NewAITees — AI Game Assets](https://newaitees.itch.io)  
 - **Email**: NewAITees@gmail.com  
 
 Please feel free to contact me with your opinions, feedback, or collaboration inquiries.

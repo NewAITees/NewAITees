@@ -20,17 +20,18 @@
     <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
 
     <!-- Open Graph tags for social media sharing -->
-    <meta property="og:title" content="Your Portfolio">
+    <meta property="og:title" content="NewAITees - AIアート・プログラミング・ゲーム配信">
     <meta property="og:description" content="Portfolio website showcasing illustrations, programming projects, and game streaming activities">
-    <meta property="og:image" content="assets/images/og-image.jpg">
-    <meta property="og:url" content="https://yourusername.github.io">
+    <meta property="og:image" content="https://newaitees.github.io/NewAITees/assets/images/og-image.jpg">
+    <meta property="og:url" content="https://newaitees.github.io/NewAITees/">
     <meta property="og:type" content="website">
+    <meta property="og:locale" content="ja_JP">
 
     <!-- Twitter Card data -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Your Portfolio">
+    <meta name="twitter:title" content="NewAITees - AIアート・プログラミング・ゲーム配信">
     <meta name="twitter:description" content="Portfolio website showcasing illustrations, programming projects, and game streaming activities">
-    <meta name="twitter:image" content="assets/images/og-image.jpg">
+    <meta name="twitter:image" content="https://newaitees.github.io/NewAITees/assets/images/og-image.jpg">
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
@@ -44,9 +45,9 @@
         }
         
         .main-nav ul li a.active {
-            color: var(--accent-color, #555);
+            color: var(--primary-color);
             font-weight: bold;
-            border-bottom: 2px solid var(--accent-color, #555);
+            border-bottom: 2px solid var(--primary-color);
         }
         
         /* ギャラリーモーダルのスタイル */
@@ -84,7 +85,7 @@
             display: inline-block;
             margin: 20px;
             padding: 10px 20px;
-            background-color: var(--accent-color, #333);
+            background-color: var(--primary-color);
             color: white;
             text-decoration: none;
             border-radius: 4px;
@@ -96,7 +97,7 @@
         }
         
         .view-more-btn:hover {
-            background-color: var(--accent-hover-color, #555);
+            background-color: var(--secondary-color);
         }
     </style>
 
@@ -110,7 +111,7 @@
                 <ul>
                     <li><a href="index.html" class="active">トップページ</a></li>
                     <li><a href="#gallery-preview-section">ギャラリー</a></li>
-                    <li><a href="#programming">プログラミング</a></li>
+                    <li><a href="#projects">プロジェクト</a></li>
                     <li><a href="#streaming">配信活動</a></li>
                     <li><a href="#contact">連絡先</a></li>
                 </ul>
@@ -161,26 +162,113 @@
             </div>
         </section>
 
-        <!-- プログラミング活動セクション -->
-        <section id="programming" class="section programming">
+        <!-- プロジェクトセクション -->
+        <section id="projects" class="projects-section">
             <div class="container">
-                <h2 data-i18n="programming.title">プログラミング活動</h2>
-                <p data-i18n="programming.description">主にAITuberや、生成AI、ModelContextProtocol（MCP）などの分野にかかわるプログラミング活動を行っています。</p>
-                
-                <div class="programming-content">
-                    <h3 data-i18n="programming.examples">例</h3>
-                    <ul>
-                        <li>
-                            <a href="https://github.com/NewAITees/TaskMateAI">TaskMateAI</a>
-                            <p data-i18n="programming.taskmate">AI用タスク管理ツール：AIエージェントのタスク管理を効率化するWebアプリケーション</p>
-                        </li>
-                        <li>
-                            <p data-i18n="programming.aituber_app">AItuber用アプリ：バーチャルYouTuber向けのAI応答生成システム</p>
-                        </li>
-                        <li>
-                            <p data-i18n="programming.gen_ai_tools">生成AI用ツール：Stable Diffusionなどの生成AIモデルを活用した画像生成補助ツール</p>
-                        </li>
-                    </ul>
+                <h2 class="section-title" data-i18n="projects.title">プロジェクト</h2>
+                <p class="section-description" data-i18n="projects.description">AIエージェント、クリエイティブツール、ゲームなど、公式ツールの延長線上にない独自の実装に力を入れています。</p>
+
+                <div class="projects-grid">
+                    <a class="project-card project-card--featured" href="https://github.com/NewAITees/workflow-engine" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card-header">
+                            <h3 class="project-card-title">workflow-engine</h3>
+                            <span class="project-card-badge" data-i18n="projects.ci_badge">CI稼働中</span>
+                        </div>
+                        <p class="project-card-desc" data-i18n="projects.workflow_engine">GitHub自体をメッセージキューにした、3エージェント構成の自律開発エンジン。Planner/Worker/Reviewerが協調してIssueからPRまでを自動で進める。</p>
+                        <div class="project-card-tags">
+                            <span class="project-card-tag">ai-agent</span>
+                            <span class="project-card-tag">dev-tooling</span>
+                            <span class="project-card-tag">orchestration</span>
+                        </div>
+                    </a>
+
+                    <a class="project-card" href="https://github.com/NewAITees/ManzAI_Studio" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card-header">
+                            <h3 class="project-card-title">ManzAI_Studio</h3>
+                        </div>
+                        <p class="project-card-desc" data-i18n="projects.manzai_studio">漫才の台本生成とLive2Dアバター、音声合成を組み合わせた創作エンターテインメント。</p>
+                        <div class="project-card-tags">
+                            <span class="project-card-tag">entertainment</span>
+                            <span class="project-card-tag">live2d</span>
+                            <span class="project-card-tag">voice</span>
+                        </div>
+                    </a>
+
+                    <a class="project-card" href="https://github.com/NewAITees/GhostKeeper" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card-header">
+                            <h3 class="project-card-title">GhostKeeper</h3>
+                        </div>
+                        <p class="project-card-desc" data-i18n="projects.ghostkeeper">ローカルLLMがゲームマスターを務めるクトゥルフ神話TRPGアプリ。</p>
+                        <div class="project-card-tags">
+                            <span class="project-card-tag">game</span>
+                            <span class="project-card-tag">ai-agent</span>
+                        </div>
+                    </a>
+
+                    <a class="project-card" href="https://github.com/NewAITees/distribution_visualization" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card-header">
+                            <h3 class="project-card-title">distribution_visualization</h3>
+                        </div>
+                        <p class="project-card-desc" data-i18n="projects.distribution_visualization">3D物理演算を使って確率分布の振る舞いを可視化する、数学・教育テーマのプロジェクト。</p>
+                        <div class="project-card-tags">
+                            <span class="project-card-tag">math</span>
+                            <span class="project-card-tag">3d</span>
+                            <span class="project-card-tag">education</span>
+                        </div>
+                    </a>
+
+                    <a class="project-card" href="https://github.com/NewAITees/game_terrarium" target="_blank" rel="noopener noreferrer">
+                        <div class="project-card-header">
+                            <h3 class="project-card-title">game_terrarium</h3>
+                        </div>
+                        <p class="project-card-desc" data-i18n="projects.game_terrarium">複数のAIエージェントが自律的に生活する様子を眺める、放置観戦型のシミュレーションゲーム実験。</p>
+                        <div class="project-card-tags">
+                            <span class="project-card-tag">game</span>
+                            <span class="project-card-tag">simulation</span>
+                        </div>
+                    </a>
+
+                    <div class="project-card project-card--inprogress">
+                        <div class="project-card-header">
+                            <h3 class="project-card-title">EventInbox</h3>
+                            <span class="project-card-badge project-card-badge--progress" data-i18n="projects.in_progress_badge">開発中</span>
+                        </div>
+                        <p class="project-card-desc" data-i18n="projects.eventinbox">未確認のイベントを画面に残し続けるデスクトップ通知アプリ。現在開発中でまだGitHub未公開。</p>
+                        <div class="project-card-tags">
+                            <span class="project-card-tag">desktop-app</span>
+                            <span class="project-card-tag">productivity</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ソフトウェア紹介セクション -->
+        <section id="software" class="software-section">
+            <div class="container">
+                <h2 class="section-title" data-i18n="software.title">ソフトウェア</h2>
+                <p class="section-description" data-i18n="software.description">実験プロジェクトだけでなく、実際に販売しているソフトウェアもあります。</p>
+
+                <div class="software-card">
+                    <div>
+                        <h3 class="software-card-title">Endless BGM Player</h3>
+                        <p class="software-card-desc" data-i18n="software.endless_bgm_player">Stable Audioを使って、PC上でBGMを無限に生成し続けるWindows向けデスクトップアプリ。作業用・配信用のループ音源が不要になります。</p>
+                        <a class="software-card-demo-link" href="https://youtube.com/shorts/fH4b9dUKAeY" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-youtube"></i> <span data-i18n="software.watch_demo">デモ動画を見る</span>
+                        </a>
+                    </div>
+                    <div class="software-card-cta-group">
+                        <a class="software-card-cta" href="https://booth.pm/ja/items/9056776" target="_blank" rel="noopener noreferrer" data-i18n="software.buy_on_booth">BOOTHで購入する</a>
+                        <a class="software-card-cta software-card-cta--alt" href="https://newaitees.itch.io" target="_blank" rel="noopener noreferrer" data-i18n="software.buy_on_itch">itchで購入する</a>
+                    </div>
+                </div>
+
+                <div class="software-card">
+                    <div>
+                        <h3 class="software-card-title">NewAITees — AI Game Assets</h3>
+                        <p class="software-card-desc" data-i18n="software.game_assets">TRPG・VTT向けに、ファンタジーモンスターや背景、アイテムなどのトークン素材パックを多数販売しています。無料サンプルパックも用意しています。</p>
+                    </div>
+                    <a class="software-card-cta" href="https://newaitees.itch.io" target="_blank" rel="noopener noreferrer" data-i18n="software.buy_on_itch">itchで購入する</a>
                 </div>
             </div>
         </section>
@@ -221,6 +309,12 @@
                             </a>
                             <a href="https://twitch.tv/japaneseotakuprogrammer" target="_blank" rel="noopener noreferrer" class="sns-icon" aria-label="Twitch">
                                 <i class="fab fa-twitch"></i> Twitch
+                            </a>
+                            <a href="https://booth.pm/ja/items/9056776" target="_blank" rel="noopener noreferrer" class="sns-icon" aria-label="BOOTH">
+                                <i class="fas fa-shop"></i> BOOTH
+                            </a>
+                            <a href="https://newaitees.itch.io" target="_blank" rel="noopener noreferrer" class="sns-icon" aria-label="itch.io">
+                                <i class="fab fa-itch-io"></i> itch.io
                             </a>
                         </div>
                     </div>

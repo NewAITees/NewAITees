@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /gallery_debug.html
+
+Sitemap: https://newaitees.github.io/NewAITees/sitemap.xml

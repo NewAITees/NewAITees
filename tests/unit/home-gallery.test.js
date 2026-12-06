@@ -272,14 +272,14 @@ describe('HomeGallery.js', () => {
     expect(galleryImage).not.toBeNull();
     
     // エラーハンドラを設定
-    galleryImage.setAttribute('onerror', "this.src='./images/247-958349849-0-12.png'; this.onerror=null;");
+    galleryImage.setAttribute('onerror', "this.src='./images/247-958349849-0-12.jpg'; this.onerror=null;");
     
     // エラーイベントをシミュレート
     const errorEvent = new window.Event('error');
     galleryImage.dispatchEvent(errorEvent);
     
     // フォールバック画像が設定されているか確認
-    expect(galleryImage.getAttribute('onerror')).toContain('./images/247-958349849-0-12.png');
+    expect(galleryImage.getAttribute('onerror')).toContain('./images/247-958349849-0-12.jpg');
   });
 });
 

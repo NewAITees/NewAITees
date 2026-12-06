@@ -16,7 +16,7 @@ function initHomeGallery() {
   if (!homeGallery) {return;}
     
   // 静的に参照されるフォールバック画像のパス
-  const FALLBACK_IMAGE_PATH = './assets/images/placeholder.png';
+  const FALLBACK_IMAGE_PATH = './assets/images/placeholder.jpg';
     
   // ロード中表示
   homeGallery.innerHTML = '<p>ギャラリーデータを読み込み中...</p>';
