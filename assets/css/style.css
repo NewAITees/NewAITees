@@ -575,6 +575,20 @@ img {
     line-height: 1.7;
 }
 
+.software-card-demo-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    margin-top: var(--spacing-sm);
+    color: var(--secondary-color);
+    font-size: var(--font-size-sm);
+    text-decoration: none;
+}
+
+.software-card-demo-link:hover {
+    text-decoration: underline;
+}
+
 .software-card-cta {
     display: inline-block;
     padding: 10px 22px;

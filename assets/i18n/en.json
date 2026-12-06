@@ -90,6 +90,7 @@
     "endless_bgm_player": "A Windows desktop app that uses Stable Audio to generate endless background music locally -- no more looping tracks for work or streaming.",
     "buy_on_booth": "Buy on BOOTH",
     "buy_on_itch": "Buy on itch.io",
+    "watch_demo": "Watch demo video",
     "game_assets": "Fantasy monster, background, and item token packs for TRPG and VTT use. Free sample packs are also available."
   }
 }
