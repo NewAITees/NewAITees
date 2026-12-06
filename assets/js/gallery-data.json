@@ -2646,9 +2646,79 @@
     "title": "monochrome"
   },
   {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_040303_0059.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/e672ebebbec86286.webp",
+    "alt": "monochrome 20260918 040303 0059",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_040355_0062.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/8160ff9da479062a.webp",
+    "alt": "monochrome 20260918 040355 0062",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_040412_0063.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/3f77dd890e480f6a.webp",
+    "alt": "monochrome 20260918 040412 0063",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_040446_0065.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/766f4c2dd72a44fa.webp",
+    "alt": "monochrome 20260918 040446 0065",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_040503_0066.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/179c0bb2d17b5274.webp",
+    "alt": "monochrome 20260918 040503 0066",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_040537_0068.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/7c6d6f21a4bb8988.webp",
+    "alt": "monochrome 20260918 040537 0068",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_040612_0070.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/20fad0b2d4d01b52.webp",
+    "alt": "monochrome 20260918 040612 0070",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_040720_0074.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/c47807d3c7c23165.webp",
+    "alt": "monochrome 20260918 040720 0074",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_040812_0077.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/28a20aece49acac6.webp",
+    "alt": "monochrome 20260918 040812 0077",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
     "src": "./assets/gallery/monochrome/monochrome_20260918_040920_0081.png",
     "thumbnail": "./assets/gallery-thumbnails/monochrome/733c4af82f81a8d4.webp",
     "alt": "monochrome 20260918 040920 0081",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_041046_0086.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/f0df80f52157a30f.webp",
+    "alt": "monochrome 20260918 041046 0086",
     "category": "monochrome",
     "title": "monochrome"
   },
@@ -3211,6 +3281,13 @@
     "alt": "miniature world 20251029 113654 0083",
     "category": "other",
     "title": "miniature world"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_015037_0001.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/4b2979b8dfe0ff20.webp",
+    "alt": "polaroid 20260918 015037 0001",
+    "category": "other",
+    "title": "polaroid"
   },
   {
     "src": "./assets/gallery/other/polaroid_20260918_015055_0002.png",
