@@ -590,6 +590,30 @@ img {
     opacity: 0.85;
 }
 
+.software-card-cta-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    align-items: stretch;
+}
+
+.software-card-cta--alt {
+    background-image: none;
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--dark-color);
+    text-align: center;
+}
+
+.software-card-cta--alt:hover {
+    opacity: 1;
+    border-color: var(--primary-color);
+}
+
+.software-card + .software-card {
+    margin-top: var(--spacing-md);
+}
+
 
 /* レスポンシブ調整 */
 @media (max-width: 768px) {
