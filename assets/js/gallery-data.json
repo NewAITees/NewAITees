@@ -1414,6 +1414,34 @@
     "title": "monochrome ruin megastructure"
   },
   {
+    "src": "./assets/gallery/horror/polaroid_20260918_043447_0083.png",
+    "thumbnail": "./assets/gallery-thumbnails/horror/3c7b22055de9686e.webp",
+    "alt": "polaroid 20260918 043447 0083",
+    "category": "horror",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/horror/polaroid_20260918_043647_0090.png",
+    "thumbnail": "./assets/gallery-thumbnails/horror/1e72c6148379b918.webp",
+    "alt": "polaroid 20260918 043647 0090",
+    "category": "horror",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/horror/polaroid_20260918_043813_0095.png",
+    "thumbnail": "./assets/gallery-thumbnails/horror/1bbeec6c5acbdbad.webp",
+    "alt": "polaroid 20260918 043813 0095",
+    "category": "horror",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/horror/polaroid_20260918_043905_0098.png",
+    "thumbnail": "./assets/gallery-thumbnails/horror/b8e6d56de2ec0c24.webp",
+    "alt": "polaroid 20260918 043905 0098",
+    "category": "horror",
+    "title": "polaroid"
+  },
+  {
     "src": "./assets/gallery/horror/polaroid_ruin_megastructure_20260917_030921_0004.png",
     "thumbnail": "./assets/gallery-thumbnails/horror/1755265afa8acd7b.webp",
     "alt": "polaroid ruin megastructure 20260917 030921 0004",
@@ -2681,6 +2709,20 @@
     "title": "monochrome"
   },
   {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_040920_0081.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/733c4af82f81a8d4.webp",
+    "alt": "monochrome 20260918 040920 0081",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
+    "src": "./assets/gallery/monochrome/monochrome_20260918_041046_0086.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/f0df80f52157a30f.webp",
+    "alt": "monochrome 20260918 041046 0086",
+    "category": "monochrome",
+    "title": "monochrome"
+  },
+  {
     "src": "./assets/gallery/monochrome/monochrome_ruin_megastructure_20260917_030131_0003.png",
     "thumbnail": "./assets/gallery-thumbnails/monochrome/a4b73e266c96b9e5.webp",
     "alt": "monochrome ruin megastructure 20260917 030131 0003",
@@ -3239,6 +3281,461 @@
     "alt": "miniature world 20251029 113654 0083",
     "category": "other",
     "title": "miniature world"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_015037_0001.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/4b2979b8dfe0ff20.webp",
+    "alt": "polaroid 20260918 015037 0001",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_015055_0002.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/8e096b09cf7cd921.webp",
+    "alt": "polaroid 20260918 015055 0002",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041156_0003.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/ed75c8ef5eb54a4a.webp",
+    "alt": "polaroid 20260918 041156 0003",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041214_0004.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/f02004d87d609d62.webp",
+    "alt": "polaroid 20260918 041214 0004",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041231_0005.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/28a9bd5ce4b20538.webp",
+    "alt": "polaroid 20260918 041231 0005",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041248_0006.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/f165775928ae71b4.webp",
+    "alt": "polaroid 20260918 041248 0006",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041322_0008.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/50a8f383aeef5fea.webp",
+    "alt": "polaroid 20260918 041322 0008",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041339_0009.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/fa54032c2435173e.webp",
+    "alt": "polaroid 20260918 041339 0009",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041356_0010.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/79d112ed75443266.webp",
+    "alt": "polaroid 20260918 041356 0010",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041414_0011.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/67b362531d682f2b.webp",
+    "alt": "polaroid 20260918 041414 0011",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041448_0013.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/e97924b7d8fc9ad7.webp",
+    "alt": "polaroid 20260918 041448 0013",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041522_0015.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/dba681b88def7cb8.webp",
+    "alt": "polaroid 20260918 041522 0015",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041539_0016.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/e81d1e74a68f9f3c.webp",
+    "alt": "polaroid 20260918 041539 0016",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041556_0017.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/3a88b943b8f376e3.webp",
+    "alt": "polaroid 20260918 041556 0017",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041613_0018.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/cd7f2b99ca0276a5.webp",
+    "alt": "polaroid 20260918 041613 0018",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041648_0020.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/c2117d7d0b0ac5b3.webp",
+    "alt": "polaroid 20260918 041648 0020",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041739_0023.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/50ac0b4304394dfc.webp",
+    "alt": "polaroid 20260918 041739 0023",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041756_0024.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/967f347710daac00.webp",
+    "alt": "polaroid 20260918 041756 0024",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041813_0025.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/8e745aefd5abc39e.webp",
+    "alt": "polaroid 20260918 041813 0025",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041849_0027.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/a40236d01643b90f.webp",
+    "alt": "polaroid 20260918 041849 0027",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041940_0030.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/64859833aa9a2c88.webp",
+    "alt": "polaroid 20260918 041940 0030",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_041957_0031.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/01166a96202bdb9d.webp",
+    "alt": "polaroid 20260918 041957 0031",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042031_0033.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/8ca63855890a28fa.webp",
+    "alt": "polaroid 20260918 042031 0033",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042048_0034.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/a16da596784d69cb.webp",
+    "alt": "polaroid 20260918 042048 0034",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042123_0036.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/56a5a1c981a37669.webp",
+    "alt": "polaroid 20260918 042123 0036",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042140_0037.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/189658d6d3ba4aa6.webp",
+    "alt": "polaroid 20260918 042140 0037",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042157_0038.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/bc5fbad309fb6851.webp",
+    "alt": "polaroid 20260918 042157 0038",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042214_0039.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/d272aba86f63880a.webp",
+    "alt": "polaroid 20260918 042214 0039",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042305_0042.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/ae0af9f618291f76.webp",
+    "alt": "polaroid 20260918 042305 0042",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042322_0043.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/6684f67de8f2b27d.webp",
+    "alt": "polaroid 20260918 042322 0043",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042339_0044.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/92d396d279928a4e.webp",
+    "alt": "polaroid 20260918 042339 0044",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042357_0045.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/78a1a31403e54173.webp",
+    "alt": "polaroid 20260918 042357 0045",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042414_0046.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/ef708042027cf637.webp",
+    "alt": "polaroid 20260918 042414 0046",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042431_0047.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/79bf205164972132.webp",
+    "alt": "polaroid 20260918 042431 0047",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042539_0051.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/f0ca1ad0f43287bb.webp",
+    "alt": "polaroid 20260918 042539 0051",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042631_0054.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/3d6cd84bb074e290.webp",
+    "alt": "polaroid 20260918 042631 0054",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042705_0056.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/cc512b8b51b4a64f.webp",
+    "alt": "polaroid 20260918 042705 0056",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042739_0058.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/5f73e0412f141427.webp",
+    "alt": "polaroid 20260918 042739 0058",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042813_0060.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/4a689c692fb203ab.webp",
+    "alt": "polaroid 20260918 042813 0060",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042830_0061.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/512e9f5da0d891a5.webp",
+    "alt": "polaroid 20260918 042830 0061",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042904_0063.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/bec76250643ad6b9.webp",
+    "alt": "polaroid 20260918 042904 0063",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042922_0064.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/60b8cc4ce4e21f46.webp",
+    "alt": "polaroid 20260918 042922 0064",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_042956_0066.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/5c474774b071b75e.webp",
+    "alt": "polaroid 20260918 042956 0066",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_043013_0067.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/5bf1da5275fbbfc1.webp",
+    "alt": "polaroid 20260918 043013 0067",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_043121_0071.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/48da8a6cd5d30f89.webp",
+    "alt": "polaroid 20260918 043121 0071",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_043138_0072.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/1cf1380a2ac0fa7c.webp",
+    "alt": "polaroid 20260918 043138 0072",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_043247_0076.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/3bcf9682bacab7d8.webp",
+    "alt": "polaroid 20260918 043247 0076",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_043630_0089.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/c1b81b6dee43a5a7.webp",
+    "alt": "polaroid 20260918 043630 0089",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_043704_0091.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/6ede624da3824439.webp",
+    "alt": "polaroid 20260918 043704 0091",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_043721_0092.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/dadc67981e23b435.webp",
+    "alt": "polaroid 20260918 043721 0092",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_043830_0096.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/ffd88919de49c2af.webp",
+    "alt": "polaroid 20260918 043830 0096",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_043847_0097.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/ab98c7c78a40236e.webp",
+    "alt": "polaroid 20260918 043847 0097",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_043939_0100.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/292686a0a611f75f.webp",
+    "alt": "polaroid 20260918 043939 0100",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_043956_0101.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/15899e6a140e56e1.webp",
+    "alt": "polaroid 20260918 043956 0101",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_044047_0104.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/b693f71c7a4365df.webp",
+    "alt": "polaroid 20260918 044047 0104",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_044230_0110.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/0e7a3c1f3f45c1d4.webp",
+    "alt": "polaroid 20260918 044230 0110",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_044505_0119.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/b30a35010ccb729e.webp",
+    "alt": "polaroid 20260918 044505 0119",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_044539_0121.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/b04c076b54329326.webp",
+    "alt": "polaroid 20260918 044539 0121",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_044556_0122.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/8df0c8d25c4aa1f0.webp",
+    "alt": "polaroid 20260918 044556 0122",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_044613_0123.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/3d3632a323f03a9e.webp",
+    "alt": "polaroid 20260918 044613 0123",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_044705_0126.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/f775a7343cc60836.webp",
+    "alt": "polaroid 20260918 044705 0126",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_044848_0132.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/5fd115205d072695.webp",
+    "alt": "polaroid 20260918 044848 0132",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_045122_0141.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/db4174103dac0a1c.webp",
+    "alt": "polaroid 20260918 045122 0141",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_045139_0142.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/6b115839a48058ad.webp",
+    "alt": "polaroid 20260918 045139 0142",
+    "category": "other",
+    "title": "polaroid"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_20260918_045213_0144.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/89ca7e8376ed1abb.webp",
+    "alt": "polaroid 20260918 045213 0144",
+    "category": "other",
+    "title": "polaroid"
   },
   {
     "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_030818_0002.png",
