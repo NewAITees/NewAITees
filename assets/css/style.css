@@ -89,6 +89,7 @@ img {
     border: 1px solid var(--primary-color);
     border-radius: var(--border-radius);
     padding: var(--spacing-xs) var(--spacing-sm);
+    color: var(--dark-color);
     cursor: pointer;
     transition: all var(--transition-speed) ease;
 }
