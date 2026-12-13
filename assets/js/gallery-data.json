@@ -2800,6 +2800,13 @@
     "title": "polaroid"
   },
   {
+    "src": "./assets/gallery/monochrome/polaroid_ruin_megastructure_20260917_053612_0034.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/4cd67379c921bf1b.webp",
+    "alt": "polaroid ruin megastructure 20260917 053612 0034",
+    "category": "monochrome",
+    "title": "polaroid ruin megastructure"
+  },
+  {
     "src": "./assets/gallery/monochrome/random_20251113_113851_0040.png",
     "thumbnail": "./assets/gallery-thumbnails/monochrome/239159adb5ff0bf1.webp",
     "alt": "random 20251113 113851 0040",
@@ -3853,6 +3860,34 @@
     "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_052957_0010.png",
     "thumbnail": "./assets/gallery-thumbnails/other/c5fd21089912ac1f.webp",
     "alt": "polaroid ruin megastructure 20260917 052957 0010",
+    "category": "other",
+    "title": "polaroid ruin megastructure"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_053145_0017.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/050e05963b776166.webp",
+    "alt": "polaroid ruin megastructure 20260917 053145 0017",
+    "category": "other",
+    "title": "polaroid ruin megastructure"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_053307_0022.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/a1d392b9c87748ba.webp",
+    "alt": "polaroid ruin megastructure 20260917 053307 0022",
+    "category": "other",
+    "title": "polaroid ruin megastructure"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_053321_0023.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/daf0ec0f717e58d5.webp",
+    "alt": "polaroid ruin megastructure 20260917 053321 0023",
+    "category": "other",
+    "title": "polaroid ruin megastructure"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_053351_0025.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/3859d7bec65a54fa.webp",
+    "alt": "polaroid ruin megastructure 20260917 053351 0025",
     "category": "other",
     "title": "polaroid ruin megastructure"
   },
