@@ -1421,6 +1421,13 @@
     "title": "dream geometry entity"
   },
   {
+    "src": "./assets/gallery/horror/fossil_reliquary_box_20261130_202607_0076.png",
+    "thumbnail": "./assets/gallery-thumbnails/horror/647b40e3d3d4e4e8.webp",
+    "alt": "fossil reliquary box 20261130 202607 0076",
+    "category": "horror",
+    "title": "fossil reliquary box"
+  },
+  {
     "src": "./assets/gallery/horror/fossil_reliquary_box_20261130_203310_0104.png",
     "thumbnail": "./assets/gallery-thumbnails/horror/c3be091c9ae82a06.webp",
     "alt": "fossil reliquary box 20261130 203310 0104",
@@ -3958,6 +3965,13 @@
     "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_054711_0076.png",
     "thumbnail": "./assets/gallery-thumbnails/other/b05f5c17820bce7b.webp",
     "alt": "polaroid ruin megastructure 20260917 054711 0076",
+    "category": "other",
+    "title": "polaroid ruin megastructure"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_054726_0077.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/d9a215d302b474e0.webp",
+    "alt": "polaroid ruin megastructure 20260917 054726 0077",
     "category": "other",
     "title": "polaroid ruin megastructure"
   },
