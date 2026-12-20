@@ -616,6 +616,13 @@
     "title": "fragmented face geometry"
   },
   {
+    "src": "./assets/gallery/abstract_image/memory_mass_box_20261130_191610_0053.png",
+    "thumbnail": "./assets/gallery-thumbnails/abstract_image/14f1345606b04409.webp",
+    "alt": "memory mass box 20261130 191610 0053",
+    "category": "abstract_image",
+    "title": "memory mass box"
+  },
+  {
     "src": "./assets/gallery/abstract_image/memory_mass_box_20261130_192752_0097.png",
     "thumbnail": "./assets/gallery-thumbnails/abstract_image/66b1b48dce8b84c4.webp",
     "alt": "memory mass box 20261130 192752 0097",
@@ -3972,6 +3979,13 @@
     "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_054726_0077.png",
     "thumbnail": "./assets/gallery-thumbnails/other/d9a215d302b474e0.webp",
     "alt": "polaroid ruin megastructure 20260917 054726 0077",
+    "category": "other",
+    "title": "polaroid ruin megastructure"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_055034_0089.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/607e3d95dd1e7557.webp",
+    "alt": "polaroid ruin megastructure 20260917 055034 0089",
     "category": "other",
     "title": "polaroid ruin megastructure"
   },
