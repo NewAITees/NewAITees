@@ -1435,6 +1435,13 @@
     "title": "fossil reliquary box"
   },
   {
+    "src": "./assets/gallery/horror/fossil_reliquary_box_20261130_201600_0036.png",
+    "thumbnail": "./assets/gallery-thumbnails/horror/378909eb0a6aa08c.webp",
+    "alt": "fossil reliquary box 20261130 201600 0036",
+    "category": "horror",
+    "title": "fossil reliquary box"
+  },
+  {
     "src": "./assets/gallery/horror/fossil_reliquary_box_20261130_202607_0076.png",
     "thumbnail": "./assets/gallery-thumbnails/horror/647b40e3d3d4e4e8.webp",
     "alt": "fossil reliquary box 20261130 202607 0076",
@@ -4014,6 +4021,13 @@
     "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_055034_0089.png",
     "thumbnail": "./assets/gallery-thumbnails/other/607e3d95dd1e7557.webp",
     "alt": "polaroid ruin megastructure 20260917 055034 0089",
+    "category": "other",
+    "title": "polaroid ruin megastructure"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_055048_0090.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/5674049943c52a8e.webp",
+    "alt": "polaroid ruin megastructure 20260917 055048 0090",
     "category": "other",
     "title": "polaroid ruin megastructure"
   },
