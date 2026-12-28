@@ -868,6 +868,13 @@
     "title": "random"
   },
   {
+    "src": "./assets/gallery/abstract_image/random_20260120_142953_0244.png",
+    "thumbnail": "./assets/gallery-thumbnails/abstract_image/e6cf290370cfccb6.webp",
+    "alt": "random 20260120 142953 0244",
+    "category": "abstract_image",
+    "title": "random"
+  },
+  {
     "src": "./assets/gallery/botanical/15-652812947-4-12.png",
     "thumbnail": "./assets/gallery-thumbnails/botanical/dd4bf26d36186d15.webp",
     "alt": "15 652812947 4 12",
@@ -2929,6 +2936,13 @@
     "src": "./assets/gallery/monochrome/random_20260120_132219_0021.png",
     "thumbnail": "./assets/gallery-thumbnails/monochrome/55c491e1031c2653.webp",
     "alt": "random 20260120 132219 0021",
+    "category": "monochrome",
+    "title": "random"
+  },
+  {
+    "src": "./assets/gallery/monochrome/random_20260120_143213_0252.png",
+    "thumbnail": "./assets/gallery-thumbnails/monochrome/73f368e220f0ae42.webp",
+    "alt": "random 20260120 143213 0252",
     "category": "monochrome",
     "title": "random"
   },
