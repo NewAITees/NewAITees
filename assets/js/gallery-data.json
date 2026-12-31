@@ -4233,5 +4233,19 @@
     "alt": "random 20260120 144017 0280",
     "category": "other",
     "title": "random"
+  },
+  {
+    "src": "./assets/gallery/other/random_20260120_144619_0301.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/323f6bb225103968.webp",
+    "alt": "random 20260120 144619 0301",
+    "category": "other",
+    "title": "random"
+  },
+  {
+    "src": "./assets/gallery/other/random_20260120_145153_0319.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/1a8ac92f4ac688c0.webp",
+    "alt": "random 20260120 145153 0319",
+    "category": "other",
+    "title": "random"
   }
 ]
