@@ -868,6 +868,13 @@
     "title": "random"
   },
   {
+    "src": "./assets/gallery/abstract_image/random_20260120_142521_0229.png",
+    "thumbnail": "./assets/gallery-thumbnails/abstract_image/15a61a26b3804511.webp",
+    "alt": "random 20260120 142521 0229",
+    "category": "abstract_image",
+    "title": "random"
+  },
+  {
     "src": "./assets/gallery/abstract_image/random_20260120_142953_0244.png",
     "thumbnail": "./assets/gallery-thumbnails/abstract_image/e6cf290370cfccb6.webp",
     "alt": "random 20260120 142953 0244",
@@ -1552,6 +1559,34 @@
     "alt": "polaroid ruin megastructure 20260917 030921 0004",
     "category": "horror",
     "title": "polaroid ruin megastructure"
+  },
+  {
+    "src": "./assets/gallery/horror/rain_archive_box_20261130_195809_0090.png",
+    "thumbnail": "./assets/gallery-thumbnails/horror/b1ec801c401d2ba8.webp",
+    "alt": "rain archive box 20261130 195809 0090",
+    "category": "horror",
+    "title": "rain archive box"
+  },
+  {
+    "src": "./assets/gallery/horror/rain_archive_box_20261130_200301_0109.png",
+    "thumbnail": "./assets/gallery-thumbnails/horror/365aefeb963b269e.webp",
+    "alt": "rain archive box 20261130 200301 0109",
+    "category": "horror",
+    "title": "rain archive box"
+  },
+  {
+    "src": "./assets/gallery/horror/rain_archive_box_20261130_200418_0114.png",
+    "thumbnail": "./assets/gallery-thumbnails/horror/abf0da506f2dc740.webp",
+    "alt": "rain archive box 20261130 200418 0114",
+    "category": "horror",
+    "title": "rain archive box"
+  },
+  {
+    "src": "./assets/gallery/horror/rain_archive_box_20261130_200620_0122.png",
+    "thumbnail": "./assets/gallery-thumbnails/horror/652183692ebf2ca6.webp",
+    "alt": "rain archive box 20261130 200620 0122",
+    "category": "horror",
+    "title": "rain archive box"
   },
   {
     "src": "./assets/gallery/horror/random_20251022_110512_0017.png",
@@ -4072,6 +4107,27 @@
     "alt": "polaroid ruin megastructure 20260917 055048 0090",
     "category": "other",
     "title": "polaroid ruin megastructure"
+  },
+  {
+    "src": "./assets/gallery/other/polaroid_ruin_megastructure_20260917_055120_0092.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/4d887399791f74b7.webp",
+    "alt": "polaroid ruin megastructure 20260917 055120 0092",
+    "category": "other",
+    "title": "polaroid ruin megastructure"
+  },
+  {
+    "src": "./assets/gallery/other/rain_archive_box_20261130_185930_0001.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/e5861608b5303ab2.webp",
+    "alt": "rain archive box 20261130 185930 0001",
+    "category": "other",
+    "title": "rain archive box"
+  },
+  {
+    "src": "./assets/gallery/other/rain_archive_box_20261130_194024_0020.png",
+    "thumbnail": "./assets/gallery-thumbnails/other/66a48f5a682351f5.webp",
+    "alt": "rain archive box 20261130 194024 0020",
+    "category": "other",
+    "title": "rain archive box"
   },
   {
     "src": "./assets/gallery/other/random_20251023_030928_0022.png",
